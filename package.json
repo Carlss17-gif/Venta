@@ -1,0 +1,10 @@
+{
+  "name": "carlsjr-dashboard",
+  "version": "1.0.0",
+  "description": "Carl's Jr Store #6 - Dashboard de Ventas",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "xlsx": "^0.18.5",
+    "busboy": "^1.6.0"
+  }
+}
