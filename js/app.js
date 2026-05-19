@@ -270,7 +270,7 @@ async function downloadPDF() {
   <tbody>${ranked.map((e,i)=>{
     const rk=i+1,pct=tv>0?((e.value/tv)*100).toFixed(1):'0.0';
     const rc=rk===1?'r1':rk===2?'r2':rk===3?'r3':'';
-    return `<tr><td class="${rc}">#${rk}</td><td>${e.name}</td><td><b>$${fmt(e.value)}</b></td><td>${pct}%</td><td>${fi(e.qty)}</td><td>${e.combos||0}</td><td>${e.queso||0}</td><td>${parseFloat(e.conversion||0).toFixed(1)}%</td><td><b>${e.score}</b></td></tr>`;
+    return `<tr><td class="${rc}">#${rk}</td><td>${e.name}</td><td><b>$${fmt(e.value)}</b></td><td>${pct}%</td><td>${fi(e."Refresco CH")}</td><td>${e."Refresco MD"||0}</td><td>${e.queso||0}</td><td>${parseFloat(e.conversion||0).toFixed(1)}%</td><td><b>${e.score}</b></td></tr>`;
   }).join('')}</tbody>
 </table>
 <h3 style="margin-bottom:14px;color:#D0021B">📋 Detalle por Empleado</h3>
